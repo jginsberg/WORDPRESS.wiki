@@ -1,1 +1,1 @@
-Welcome to the WORDPRESS wiki!
+W0RDPRESS 1S C00L
