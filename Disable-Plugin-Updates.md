@@ -1,5 +1,5 @@
-In main .php file for the plugin add the following script:
-NOTE: If you use this on multiple sites you must change 'dd_remove_update_nag' with your plugins prefix
+**Insert into main .php file for the plugin **
+**If you use this on multiple sites you must change 'dd_remove_update_nag' with your plugins prefix**
 
 
 ***
