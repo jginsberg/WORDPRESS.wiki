@@ -1,4 +1,5 @@
-Insert into main .php file for the plugin 
+**Insert into main .php file for the plugin** <br>
+
 **If you use this on multiple sites you must change 'dd_remove_update_nag' with your plugins prefix**
 
 
