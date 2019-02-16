@@ -1,1 +1,1 @@
-W0RDPRE$$ 1S C00L
+Wordpress Tips
