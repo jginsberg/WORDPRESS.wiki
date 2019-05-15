@@ -1,9 +1,10 @@
 //Internal Vs External
+
 ob_start();
-	unset($ipShared);
-	unset($ipSharedExploded);
-	unset($status);
-	unset($ipProxy);
+unset($ipShared);
+unset($ipSharedExploded);
+unset($status);
+unset($ipProxy);
 //If site is through a proxy use these
 //$ipShared = getenv('HTTP_X_FORWARDED_FOR');
 //$ipSharedExploded= array_shift(explode(",",getenv('HTTP_X_FORWARDED_FOR')));
